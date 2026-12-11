@@ -4,6 +4,20 @@ An interactive Number Guessing Game built with **Python** and **Streamlit**, fea
 
 Players try to guess a randomly generated number within a limited number of attempts. The fewer attempts they need, the more points they earn!
 
+
+## 🌐 Live Demo
+
+Play the game here:
+
+👉 https://number-guessing-game-with-score.streamlit.app/
+
+## 💻 Source Code
+
+GitHub Repository:
+
+https://github.com/nusratjahan-qbit/number-guessing-game-with-score
+
+
 ## 🚀 Features
 
 - **Three Difficulty Levels:** Choose between Easy, Medium, and Hard.
